@@ -1,5 +1,14 @@
 (() => {
   const root = document.documentElement;
+
+  // Resume routes keep their own language and always remain light.
+  if (root.dataset.page === 'resume' || document.querySelector('.resume-paper')) {
+    document.querySelector('[data-resume-print]')?.addEventListener('click', async () => {
+      if (document.fonts) await document.fonts.ready;
+      window.print();
+    });
+    return;
+  }
   const THEME_KEY = 'portfolio-theme';
   const LOCALE_KEY = 'portfolio-locale';
   let revealObserver;
