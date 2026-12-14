@@ -61,6 +61,7 @@ String _renderResume(bool fa) => '''
     <p class="resume-location">${fa ? 'کرمان، ایران' : 'Kerman, Iran'}</p>
     <address class="resume-contacts" dir="ltr">
       <a href="mailto:smae1993@gmail.com">smae1993@gmail.com</a>
+      <a href="tel:+989136336002">${fa ? '09136336002' : '+98 913 633 6002'}</a>
       <a href="https://github.com/smae1993">github.com/smae1993</a>
       <a href="https://www.linkedin.com/in/smae1993/">linkedin.com/in/smae1993</a>
     </address>
@@ -69,8 +70,8 @@ String _renderResume(bool fa) => '''
   <section class="resume-section" aria-labelledby="resume-summary">
     <h2 id="resume-summary">${fa ? 'خلاصه حرفه‌ای' : 'Professional Summary'}</h2>
     <p>${fa
-        ? 'توسعه‌دهنده نرم‌افزار با سابقه توسعه بک‌اند، وب و اپلیکیشن موبایل و تحصیلات مهندسی الکترونیک. تمرکز تخصصی فعلی بر توسعه بک‌اند با Go است و طی دو سال اخیر به‌صورت تمام‌وقت با این زبان فعالیت داشته‌ام.'
-        : 'Software developer with experience in backend, web and mobile application development and an academic background in electronics engineering. Currently focused on Go backend development, with the past two years dedicated to full-time Go development.'}</p>
+        ? 'توسعه‌دهنده نرم‌افزار با سابقه توسعه بک‌اند، وب و اپلیکیشن موبایل و تحصیلات مهندسی الکترونیک. دارای تجربه مدیریت بخش نرم‌افزار، با تمرکز فعلی بر توسعه بک‌اند و دو سال فعالیت تمام‌وقت با Go.'
+        : 'Software developer with experience in backend, web and mobile application development and an academic background in electronics engineering. Experienced in software department management, with a current focus on backend engineering and two years of full-time Go development.'}</p>
   </section>
 
   <section class="resume-section" aria-labelledby="resume-experience">
@@ -82,6 +83,7 @@ String _renderResume(bool fa) => '''
       </div>
       <p class="resume-position">${fa ? 'توسعه‌دهنده نرم‌افزار' : 'Software Developer'}</p>
       <ul>
+        <li>${fa ? 'مدیریت بخش نرم‌افزار شرکت.' : 'Management of the software department.'}</li>
         <li>${fa ? 'دو سال اخیر: توسعه‌دهنده تمام‌وقت Go.' : 'Past two years: full-time Go developer.'}</li>
         <li>${fa ? 'توسعه نرم‌افزار با Android، Flutter، Laravel و React.' : 'Software development with Android, Flutter, Laravel and React.'}</li>
       </ul>
@@ -102,6 +104,23 @@ String _renderResume(bool fa) => '''
     </article>
   </section>
 
+  <section class="resume-section" aria-labelledby="resume-projects">
+    <h2 id="resume-projects">${fa ? 'پروژه‌های منتخب Go' : 'Selected Go Projects'}</h2>
+    <article class="resume-entry">
+      <div class="resume-entry-heading">
+        <h3>${fa ? 'کارمانیا — اکوسیستم نرم‌افزارهای کسب‌وکار' : 'Karmania — Business Software Ecosystem'}</h3>
+        <a class="resume-project-link" href="https://karmania.net" dir="ltr">karmania.net</a>
+      </div>
+      <p>${fa ? 'توسعه اکوسیستم نرم‌افزاری با Go برای دیجیتال‌سازی و مدیریت یکپارچه فرایندهای کسب‌وکار.' : 'Development of a Go-based software ecosystem for digitizing and managing business workflows.'}</p>
+    </article>
+    <article class="resume-entry">
+      <div class="resume-entry-heading">
+        <h3>${fa ? 'برد امبدد — نیوالکترون' : 'Embedded Board — New Electron'}</h3>
+      </div>
+      <p>${fa ? 'توسعه نرم‌افزار برد امبدد با Go؛ پروژه هنوز وارد مرحله فروش نشده است.' : 'Go software development for an embedded board; the project has not yet reached commercial release.'}</p>
+    </article>
+  </section>
+
   <section class="resume-section" aria-labelledby="resume-education">
     <h2 id="resume-education">${fa ? 'تحصیلات' : 'Education'}</h2>
     <article class="resume-entry">
@@ -109,16 +128,20 @@ String _renderResume(bool fa) => '''
         <h3>${fa ? 'کارشناسی مهندسی الکترونیک' : 'B.Sc. in Electronics Engineering'}</h3>
         <span class="resume-date">${fa ? '۱۳۹۰ – ۱۳۹۴' : '2011 – 2015'}</span>
       </div>
+      <p class="resume-position">${fa ? 'دانشگاه دریانوردی چابهار' : 'Chabahar Maritime University'}</p>
     </article>
   </section>
 
   <section class="resume-section" aria-labelledby="resume-skills">
-    <h2 id="resume-skills">${fa ? 'مهارت‌های فنی' : 'Technical Skills'}</h2>
+    <h2 id="resume-skills">${fa ? 'مهارت‌های فنی و زبان' : 'Technical &amp; Language Skills'}</h2>
     <dl class="resume-skills">
       <div><dt>${fa ? 'بک‌اند — Go و Laravel' : 'Backend — Go, Laravel'}</dt><dd>${fa ? 'خوب' : 'Proficient'}</dd></div>
+      <div><dt>${fa ? 'پایگاه داده — PostgreSQL، MySQL و Redis' : 'Databases — PostgreSQL, MySQL, Redis'}</dt><dd>${fa ? 'آشنایی عملی' : 'Working knowledge'}</dd></div>
+      <div><dt>${fa ? 'زیرساخت و ابزار توسعه — Linux، Docker و Git' : 'Infrastructure &amp; Tools — Linux, Docker, Git'}</dt><dd>${fa ? 'خوب' : 'Proficient'}</dd></div>
       <div><dt>${fa ? 'توسعه موبایل — Flutter' : 'Mobile Development — Flutter'}</dt><dd>${fa ? 'خوب' : 'Proficient'}</dd></div>
       <div><dt>${fa ? 'فرانت‌اند — React' : 'Frontend — React'}</dt><dd>${fa ? 'متوسط' : 'Intermediate'}</dd></div>
       <div><dt>${fa ? 'سخت‌افزار و سیستم‌های امبدد' : 'Hardware &amp; Embedded Systems'}</dt><dd>${fa ? 'متوسط' : 'Intermediate'}</dd></div>
+      <div><dt>${fa ? 'زبان انگلیسی' : 'English'}</dt><dd>${fa ? 'متوسط' : 'Intermediate'}</dd></div>
     </dl>
   </section>
 </main>
