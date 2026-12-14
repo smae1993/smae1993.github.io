@@ -6,6 +6,7 @@
 
 - طراحی اختصاصی Dark/Light با همان ظاهر نسخه قبلی
 - زبان پیش‌فرض انگلیسی در مسیر `/`
+- رزومه دوزبانه قابل چاپ A4 در `/resume/` و `/fa/resume/` با امکان ذخیره PDF
 - نسخه فارسی RTL در مسیر `/fa/`
 - اولویت Toolkit: **Go → Backend → Data & Infrastructure**
 - Command Palette با `Ctrl/⌘ + K`
@@ -36,6 +37,7 @@ dart pub global run jaspr_cli:jaspr build --sitemap-domain https://smae1993.gith
 lib/
 ├── main.server.dart
 ├── site.dart
+├── resume.dart
 └── site_data.dart
 web/
 ├── styles/
