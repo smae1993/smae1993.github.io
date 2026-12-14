@@ -195,8 +195,8 @@ String _renderResume(bool fa) => '''
       </article>
       <article class="resume-entry">
         <h3>${fa ? 'برد امبدد — نیوالکترون' : 'Embedded Board — New Electron'}</h3>
-        <p>${fa ? 'توسعه نرم‌افزار برد امبدد با Go؛ پروژه هنوز وارد مرحله فروش نشده است.' : 'Go software development for an embedded board; the project has not yet reached commercial release.'}</p>
-        <p class="resume-stack" dir="ltr">Go · Embedded Systems</p>
+        <p>${fa ? 'طراحی و توسعه نرم‌افزار برد امبدد نیوالکترون با زبان Go، در محیط Embedded Linux. نرم‌افزار بر بستر سیستم‌عامل مبتنی بر کرنل لینوکس اجرا می‌شود و بر توسعه نرم‌افزار برای سامانه‌های سخت‌افزاری تمرکز دارد.' : 'Design and development of Go software for New Electron’s embedded board, running on a Linux kernel-based embedded operating system, with a focus on software development for hardware platforms.'}</p>
+        <p class="resume-stack" dir="ltr">Go · Embedded Linux · Linux Kernel · Embedded Systems</p>
       </article>
     </section>
     <section class="resume-section" aria-labelledby="resume-skills">
