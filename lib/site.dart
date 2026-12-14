@@ -5,6 +5,7 @@ import 'package:jaspr/jaspr.dart';
 import 'package:jaspr/server.dart' show Document;
 import 'package:jaspr_router/jaspr_router.dart';
 
+import 'resume.dart';
 import 'site_data.dart';
 
 const _htmlEscape = HtmlEscape();
@@ -32,6 +33,8 @@ class SiteRouter extends StatelessComponent {
       routes: [
         Route(path: '/', builder: (_, __) => const PortfolioPage(copy: en)),
         Route(path: '/fa', builder: (_, __) => const PortfolioPage(copy: fa)),
+        Route(path: '/resume', builder: (_, __) => const ResumePage(isFa: false)),
+        Route(path: '/fa/resume', builder: (_, __) => const ResumePage(isFa: true)),
       ],
     );
   }
@@ -144,6 +147,7 @@ String _renderPage(PortfolioCopy copy) {
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">${_e(copy.heroPrimary)}<svg viewBox="0 0 24 24"><path d="${isFa ? 'm8 5-7 7 7 7M1 12h22' : 'm16 5 7 7-7 7M23 12H1'}"></path></svg></a>
           <a class="button button-ghost" href="#contact">${_e(copy.heroSecondary)}</a>
+          <a class="button button-ghost" href="${isFa ? '/fa/resume/' : '/resume/'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8"></path></svg>${isFa ? 'رزومه من' : 'My Resume'}</a>
         </div>
         <div class="hero-meta" dir="ltr"><span>Kerman · Iran</span><i></i><span>UTC +03:30</span><i></i><span>Remote friendly</span></div>
       </div>
