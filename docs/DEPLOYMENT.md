@@ -22,7 +22,7 @@ dart pub global run jaspr_cli:jaspr serve
 dart pub global run jaspr_cli:jaspr build --sitemap-domain https://smae1993.github.io
 ```
 
-خروجی نهایی داخل `build/jaspr/` ساخته می‌شود. پروژه در حالت `static` است و مسیرهای `/` و `/fa/` هنگام build پیش‌رندر می‌شوند.
+خروجی نهایی داخل `build/jaspr/` ساخته می‌شود. پروژه در حالت `static` است و مسیرهای `/`، `/fa/`، `/resume/` و `/fa/resume/` هنگام build پیش‌رندر می‌شوند.
 
 ## انتشار خودکار در GitHub Pages
 
@@ -58,3 +58,7 @@ Workflow موجود در `.github/workflows/deploy.yml` با هر Push روی ش
 1. فایل `web/CNAME` را با دامنه موردنظر بسازید.
 2. canonicalها و آدرس sitemap در تنظیمات build را هماهنگ کنید.
 3. DNS را طبق راهنمای GitHub Pages تنظیم کنید.
+
+## رزومه قابل چاپ
+
+رزومه انگلیسی در `/resume/` و فارسی در `/fa/resume/` قرار دارد. محتوا در `lib/resume.dart` و استایل مستقل چاپ در `web/styles/resume.css` است. در پیش‌نمایش چاپ، A4 و Portrait را انتخاب کنید و Headers and footers مرورگر را خاموش کنید. تغییر زبان رزومه مستقل از ترجیح زبان و تم پورتفولیو است. تاریخ‌های میلادی براساس سال شروع معادل سال شمسی درج شده‌اند؛ در صورت دسترسی به ماه دقیق باید بازبینی شوند.
